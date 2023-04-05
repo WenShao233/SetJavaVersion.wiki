@@ -3,4 +3,4 @@
 
 ## 导航 
 * [简介](https://github.com/WenShao233/SetJavaVersion/wiki/简介 "点我查看 简介")
-* [更新日志](https://github.com/WenShao233/SetJavaVersion/wiki/更新日志 "点我查看 更新日志")
+* [更新日志](https://github.com/WenShao233/SetJavaVersion/wiki/更新日志 "点我跳转至 更新日志")
