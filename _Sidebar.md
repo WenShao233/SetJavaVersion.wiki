@@ -29,24 +29,14 @@
         <li>
             <details>
                 <summary>
-                    <a href = "https://github.com/WenShao233/SetJavaVersion/wiki/更新日志#更新预告" title = "点我跳转至 更新日志-更新预告">更新日志-更新预告<a>
+                    <a href = "https://github.com/WenShao233/SetJavaVersion/wiki/更新日志#更新预告" title = "点我跳转至 更新日志-更新预告">更新日志-更新预告</a>
                 </summary>
                 <ul>
                     <li>
-                        <a href = "https://github.com/WenShao233/SetJavaVersion/wiki/更新日志#v11" title = "点我跳转至 更新日志-更新预告-v1">更新日志-v1.1</a>
-                    </li>
-                </ul>
-            </details>
-        </li>
-        <li>
-            <details>
-                <summary>
-                    <a href = "https://github.com/WenShao233/SetJavaVersion/wiki/更新日志#更新日志" title = "点我跳转至 更新日志-更新日志">更新日志-更新日志<a>
-                    </summary>
-                <ul>
-                    <li>
-                        <a href = "https://github.com/WenShao233/SetJavaVersion/wiki/更新日志#v100" title = "点我跳转至 更新日志-v1.0.0">更新日志-v1.0.0</a>
                         <details>
+                            <summary>
+                            <a href = "https://github.com/WenShao233/SetJavaVersion/wiki/更新日志#v100" title = "点我跳转至 更新日志-v1.0.0">更新日志-v1.0.0</a>
+                            </summary>
                             <ul>
                                 <li>
                                     <a href = "https://github.com/WenShao233/SetJavaVersion/wiki/更新日志#新内容" title = "点我跳转至 更新日志-v1.0.0-新内容">更新日志-v1.0.0-新内容</a>
@@ -60,6 +50,15 @@
                             </ul>
                         </details>
                     </li>
+                </ul>
+            </details>
+        </li>
+        <li>
+            <details>
+                <summary>
+                    <a href = "https://github.com/WenShao233/SetJavaVersion/wiki/更新日志#更新日志" title = "点我跳转至 更新日志-更新日志">更新日志-更新日志</a>
+                    </summary>
+                <ul>
                     <li>
                         <a href = "https://github.com/WenShao233/SetJavaVersion/wiki/更新日志#v021-beta" title = "点我跳转至 更新日志-v0.2.1-beta">更新日志-v0.2.1-beta</a>
                     </li>
@@ -72,4 +71,5 @@
                 </ul>
             </details>
         </li>
+    </ul>
 </details>
